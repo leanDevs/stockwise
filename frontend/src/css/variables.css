@@ -1,0 +1,19 @@
+:root {
+  --bg: #171717;
+  --bg-2: #22211f;
+  --panel: #f6f1e8;
+  --panel-2: #fbf8f2;
+  --surface: #ffffff;
+  --steel: #2f3a44;
+  --accent: #b8652b;
+  --accent-strong: #8d4f1f;
+  --danger: #b42318;
+  --warning: #d97706;
+  --success: #1f7a4f;
+  --info: #2563eb;
+  --text: #1c1b19;
+  --muted: #665f55;
+  --border: #d9cfbf;
+  --shadow: 0 24px 60px rgba(12, 10, 9, 0.14);
+  --radius: 22px;
+}

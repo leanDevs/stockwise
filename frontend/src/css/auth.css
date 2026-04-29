@@ -1,0 +1,141 @@
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  background:
+    linear-gradient(135deg, rgba(27, 27, 25, 0.95), rgba(48, 41, 35, 0.94)),
+    linear-gradient(180deg, #5b5146, #1f1d1a);
+  color: #f6f1e8;
+}
+
+.auth-page__panel,
+.auth-card {
+  padding: 56px;
+}
+
+.auth-page__panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+  background:
+    linear-gradient(180deg, rgba(184, 101, 43, 0.14), transparent),
+    repeating-linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.03),
+      rgba(255, 255, 255, 0.03) 12px,
+      transparent 12px,
+      transparent 24px
+    );
+}
+
+.auth-page__badge,
+.sidebar__brand-badge {
+  width: 56px;
+  height: 56px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #d48340, #9d5824);
+  color: white;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  box-shadow: 0 14px 28px rgba(184, 101, 43, 0.35);
+}
+
+.auth-page__brand {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.auth-page__eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.68);
+  margin: 0 0 12px;
+}
+
+.auth-page h1 {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 3.4rem);
+  line-height: 1.06;
+  max-width: 12ch;
+}
+
+.auth-feature,
+.auth-helper {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 18px 20px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.auth-feature {
+  display: flex;
+  gap: 16px;
+}
+
+.auth-feature svg {
+  font-size: 1.3rem;
+  color: #f2b37e;
+  flex: 0 0 auto;
+  margin-top: 2px;
+}
+
+.auth-feature strong,
+.auth-helper strong {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.auth-feature p,
+.auth-helper p {
+  margin: 0;
+  color: rgba(246, 241, 232, 0.74);
+}
+
+.auth-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: rgba(246, 241, 232, 0.98);
+  color: var(--text);
+}
+
+.auth-card__header h2 {
+  margin: 0 0 6px;
+  font-size: 2rem;
+}
+
+.auth-card__header p:last-child {
+  margin: 0 0 24px;
+  color: var(--muted);
+}
+
+.password-field {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 0 12px 0 18px;
+  background: var(--surface);
+}
+
+.password-field input {
+  flex: 1;
+  border: none;
+  background: transparent;
+}
+
+.password-field input:focus {
+  outline: none;
+}
+
+.password-field:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
