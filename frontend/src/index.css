@@ -1,0 +1,18 @@
+@import './css/variables.css';
+@import './css/base.css';
+@import './css/auth.css';
+@import './css/layout.css';
+@import './css/ui.css';
+@import './css/charts.css';
+@import './css/responsive.css';
+
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: 'Courier New', monospace;
+}
